@@ -1,0 +1,123 @@
+.what-guided-us {
+  background-color: #152f2b;
+  color: #ffffff;
+  padding: 2rem;
+}
+
+.what-guided-us-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.introduction-paragraph {
+  color: var(--color-secondary);
+  font-size: 1.4rem;
+  margin-bottom: 2rem;
+}
+
+.introduction-heading {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.numbers {
+  color: var(--color-secondary);
+  margin: 1rem;
+}
+
+@media (min-width: 768px) {
+  .what-guided-us {
+    padding: 5rem 4rem;
+  }
+
+  .what-guided-us-card {
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .introduction-paragraph {
+    font-size: 1.1rem;
+    letter-spacing: 0.08em;
+    margin-bottom: 1.2rem;
+  }
+
+  .introduction-heading {
+    font-size: 3.8rem;
+    margin-bottom: 3.5rem;
+  }
+
+  .our-values-box-container {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3rem 4rem;
+  }
+
+  .numbers {
+    margin: 0 0 1rem 0;
+    font-size: 1.3rem;
+    font-weight: 600;
+  }
+
+  .our-values-box-container h3 {
+    font-size: 2.2rem;
+    line-height: 1.3;
+  }
+}
+
+@media (min-width: 1024px) {
+  .what-guided-us {
+    padding: 7rem 5rem;
+  }
+
+  .what-guided-us-card {
+    max-width: 112rem;
+  }
+
+  .introduction-heading {
+    font-size: 4.4rem;
+    margin-bottom: 4.5rem;
+  }
+
+  .our-values-box-container {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2.5rem;
+  }
+
+  .our-values-box-container h3 {
+    font-size: 1.85rem;
+    line-height: 1.3;
+  }
+
+  .our-values-box-container > div:last-child h3 {
+    max-width: 14rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .what-guided-us {
+    padding: 8rem 6rem;
+  }
+
+  .what-guided-us-card {
+    max-width: 120rem;
+  }
+
+  .introduction-heading {
+    font-size: 4.8rem;
+  }
+
+  .our-values-box-container {
+    gap: 3rem;
+  }
+
+  .our-values-box-container h3 {
+    font-size: 2rem;
+  }
+
+  .our-values-box-container > div:last-child h3 {
+    max-width: 15rem;
+  }
+}

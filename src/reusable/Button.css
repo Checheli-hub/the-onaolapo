@@ -20,3 +20,9 @@
 .view-episodes-btn:hover {
   background-color: #006b44;
 }
+
+@media (min-width: 768px) {
+  .view-episodes-btn {
+    display: none;
+  }
+}

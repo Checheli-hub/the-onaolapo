@@ -1,7 +1,7 @@
 import React from "react";
 import VideoPlayButton from "../reusable/VideoPlayButton";
 import useVideoPlayer from "../hooks/useVideoPlayer";
-import "./HerVoice.css";
+
 function HerVoice({ videoSrc }) {
   const {
     isPlaying,

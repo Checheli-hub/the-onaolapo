@@ -1,0 +1,221 @@
+.people-behind-purpose {
+  background-color: #fbf9f2;
+  padding: 2rem;
+}
+
+.purpose-title {
+  color: var(--color-green);
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  font-weight: 500;
+  margin-left: 2rem;
+}
+.purpose-heading {
+  font-size: 4rem;
+  margin-bottom: 2rem;
+  margin-left: 2rem;
+}
+
+.hosts-cards {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.co-host-card {
+  border-radius: 2rem;
+  background-color: #ffffff;
+  margin-bottom: 3rem;
+  padding: 2rem;
+}
+
+.co-host-card img {
+  width: 100%;
+  max-width: 45rem;
+  box-sizing: border-box;
+  height: 38rem;
+  object-fit: cover;
+  border-radius: 1rem;
+  margin-bottom: 2rem;
+}
+
+.host-name {
+  font-size: 3rem;
+  font-weight: 900;
+  margin-bottom: 2rem;
+}
+
+.co-host {
+  color: var(--color-green);
+  font-weight: 900;
+  margin-bottom: 2rem;
+}
+
+.co-host-info {
+  color: #5d736c;
+  margin-bottom: 2rem;
+  width: 100%;
+}
+.the-onaolapo-show {
+  color: var(--color-green);
+  margin-bottom: 2rem;
+}
+
+@media (min-width: 768px) {
+  .people-behind-purpose {
+    padding: 5rem 4rem;
+  }
+
+  .purpose-container {
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .purpose-title {
+    margin-left: 0;
+    font-size: 1.1rem;
+    letter-spacing: 0.08em;
+    margin-bottom: 1.2rem;
+  }
+
+  .purpose-heading {
+    margin-left: 0;
+    font-size: 3.8rem;
+    margin-bottom: 3rem;
+  }
+
+  .hosts-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: stretch;
+    gap: 2.5rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .co-host-card {
+    margin-bottom: 0;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .co-host-card img {
+    max-width: 100%;
+    height: 32rem;
+    margin-bottom: 2rem;
+  }
+
+  .co-host-details {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+
+  .host-name {
+    font-size: 2.6rem;
+    margin-bottom: 0.6rem;
+  }
+
+  .co-host {
+    font-size: 1.3rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .co-host-info {
+    font-size: 1.5rem;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+  }
+
+  .the-onaolapo-show {
+    margin-top: auto;
+    margin-bottom: 0;
+    font-size: 1.3rem;
+  }
+
+  .purpose-footer {
+    font-size: 1.4rem;
+    color: #5d736c;
+  }
+}
+
+@media (min-width: 1024px) {
+  .people-behind-purpose {
+    padding: 7rem 5rem;
+  }
+
+  .purpose-container {
+    max-width: 112rem;
+  }
+
+  .purpose-heading {
+    font-size: 4.4rem;
+    margin-bottom: 3.5rem;
+  }
+
+  .hosts-cards {
+    gap: 3rem;
+  }
+
+  .co-host-card {
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    gap: 2.5rem;
+    padding: 2.5rem;
+    align-items: stretch;
+  }
+
+  .co-host-card img {
+    height: 32rem;
+    margin-bottom: 0;
+  }
+
+  .co-host-details {
+    padding: 1rem 0;
+  }
+
+  .host-name {
+    font-size: 2.8rem;
+  }
+
+  .co-host-info {
+    font-size: 1.5rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .people-behind-purpose {
+    padding: 8rem 6rem;
+  }
+
+  .purpose-container {
+    max-width: 120rem;
+  }
+
+  .purpose-heading {
+    font-size: 4.8rem;
+  }
+
+  .hosts-cards {
+    gap: 3.5rem;
+  }
+
+  .co-host-card {
+    grid-template-columns: 1fr 1.2fr;
+    gap: 3rem;
+    padding: 2.8rem;
+  }
+
+  .co-host-card img {
+    height: 35rem;
+  }
+
+  .host-name {
+    font-size: 3rem;
+  }
+
+  .co-host-info {
+    font-size: 1.6rem;
+  }
+}

@@ -40,8 +40,55 @@
   max-width: 100%;
 }
 
+.everyone-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
 .everyone-card a {
   color: var(--color-green);
   font-weight: bold;
   font-size: 1.3rem;
+}
+
+@media (min-width: 768px) {
+  .everyones-place {
+    padding: 4rem;
+  }
+
+  .everyone-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .everyone-card {
+    margin-top: 0;
+  }
+}
+
+@media (min-width: 1024px) {
+  .everyones-place {
+    padding: 6rem 7rem;
+  }
+
+  .everyones-place-heading {
+    max-width: 82rem;
+    font-size: 4rem;
+    line-height: 1.15;
+  }
+
+  .everyone-cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2.5rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .everyones-place {
+    padding: 7rem 9rem;
+  }
+
+  .everyone-cards {
+    gap: 3rem;
+  }
 }

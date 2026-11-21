@@ -12,16 +12,18 @@ function EveryonesPlace() {
           Small actions. Extraordinary possibilities.
         </h3>
       </div>
-      {everyonesPlace.map((place) => (
-        <Cards
-          key={place.id}
-          title={place.title}
-          description={place.description}
-          linkText={place.linkText}
-          linkTo={place.linkTo}
-          className="everyone-card"
-        />
-      ))}
+      <div className="everyone-cards">
+        {everyonesPlace.map((place) => (
+          <Cards
+            key={place.id}
+            title={place.title}
+            description={place.description}
+            linkText={place.linkText}
+            linkTo={place.linkTo}
+            className="everyone-card"
+          />
+        ))}
+      </div>
     </section>
   );
 }

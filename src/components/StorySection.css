@@ -96,3 +96,139 @@
 .watch-intro-btn:hover {
   opacity: 0.75;
 }
+
+@media (min-width: 768px) {
+  .story-section {
+    display: grid;
+    grid-template-columns: 0.75fr 1.25fr;
+    grid-template-areas:
+      "video content"
+      "video action";
+    align-items: center;
+    column-gap: 3rem;
+    padding: 3rem 4rem;
+    text-align: left;
+  }
+
+  .story-content {
+    grid-area: content;
+    width: 100%;
+    margin: 0;
+  }
+
+  .story-content p:first-of-type {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+  }
+
+  .story-content h2 {
+    font-size: 2.4rem;
+    line-height: 1.15;
+    margin: 0;
+  }
+
+  .story-content p:last-of-type {
+    font-size: 1.3rem;
+    margin: 1rem 0 0;
+  }
+
+  .video-container {
+    grid-area: video;
+    width: 100%;
+    height: 12.2rem;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .video-info {
+    font-size: 1.5rem;
+    padding: 1.2rem;
+    gap: 1rem;
+  }
+
+  .video-info p {
+    max-width: 9rem;
+    line-height: 1.15;
+  }
+
+  .video-duration {
+    font-size: 1rem;
+    padding: 0.7rem 1rem;
+  }
+
+  .video-container > div:last-child {
+    height: 100%;
+  }
+
+  .video-player {
+    display: block;
+  }
+
+  .watch-intro-btn {
+    grid-area: action;
+    justify-self: start;
+    align-self: start;
+    margin: 1.5rem 0 0;
+    font-size: 1.2rem;
+  }
+}
+@media (min-width: 1024px) {
+  .story-section {
+    grid-template-columns: 0.85fr 1.15fr;
+    column-gap: 4rem;
+    padding: 5rem 7rem;
+  }
+
+  .video-container {
+    height: 22rem;
+  }
+
+  .video-info {
+    font-size: 2rem;
+    padding: 2rem;
+    gap: 2rem;
+  }
+
+  .video-info p {
+    max-width: 12rem;
+  }
+
+  .video-duration {
+    font-size: 1.2rem;
+  }
+
+  .story-content p:first-of-type {
+    font-size: 1.3rem;
+  }
+
+  .story-content h2 {
+    font-size: 3.5rem;
+  }
+
+  .story-content p:last-of-type {
+    font-size: 1.5rem;
+  }
+
+  .watch-intro-btn {
+    font-size: 1.4rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .story-section {
+    grid-template-columns: 0.85fr 1.15fr;
+    column-gap: 5rem;
+    padding: 6rem 9rem;
+  }
+
+  .video-container {
+    height: 25rem;
+  }
+
+  .story-content h2 {
+    font-size: 4rem;
+  }
+
+  .story-content p:last-of-type {
+    font-size: 1.7rem;
+  }
+}

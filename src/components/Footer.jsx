@@ -33,6 +33,7 @@ function Footer() {
         </div>
 
         <div className="footer-socials">
+          <h3>Stay in touch</h3>
           <a
             href="https://www.youtube.com/@theonaolaposhow"
             target="_blank"

@@ -9,6 +9,7 @@ import Support from "./pages/Support";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import Contact from "./pages/Contact";
+import Newsletter from "./components/Newsletter";
 
 function App() {
   return (
@@ -23,6 +24,7 @@ function App() {
         <Route path="/contact" element={<Contact />} />
         <Route path="/support" element={<Support />} />
       </Routes>
+      <Newsletter />
       <Footer />
     </>
   );

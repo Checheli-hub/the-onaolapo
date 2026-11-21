@@ -1,7 +1,6 @@
 import React from "react";
 import VideoPlayButton from "../reusable/VideoPlayButton";
 import useVideoPlayer from "../hooks/useVideoPlayer";
-import "./Parenting.css";
 
 function Parenting({ videoSrc }) {
   const {

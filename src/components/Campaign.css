@@ -6,6 +6,16 @@
   flex-direction: column;
 }
 
+.campaign-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.campaign-right {
+  display: none;
+}
+
 .campaign-content p {
   color: var(--color-secondary);
   font-size: 1.3rem;
@@ -13,7 +23,7 @@
   margin-bottom: 3rem;
 }
 
-.campaign-content h2 {
+.campaign-content h1 {
   font-family: var(--font-heading);
   font-size: 3.8rem;
   line-height: 1.15;
@@ -48,4 +58,133 @@
   font-weight: 600;
   text-decoration: none;
   margin-top: 3rem;
+}
+
+@media (min-width: 768px) {
+  .campaign-section {
+    width: calc(100% - 6rem);
+    max-width: 120rem;
+    margin: 0 auto;
+    padding: 4rem;
+    min-height: 32rem;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5rem;
+    border-radius: 2rem;
+    margin: 2rem 4rem;
+    position: relative;
+  }
+
+  .campaign-left {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .campaign-content h1 {
+    font-size: 2.7rem;
+    line-height: 1.15;
+  }
+
+  .campaign-description {
+    margin: 2.5rem 0;
+    font-size: 1.3rem;
+  }
+
+  .campaign-actions {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .campaign-btn {
+    width: auto;
+    white-space: nowrap;
+  }
+
+  .volunteer-link {
+    margin-top: 0;
+    white-space: nowrap;
+  }
+
+  .campaign-right {
+    align-self: flex-start;
+    display: block;
+    margin-top: -1.5rem;
+    flex: 0 0 22rem;
+    display: block;
+    position: absolute;
+    top: 3rem;
+    right: 4rem;
+  }
+
+  .campaign-right h2 {
+    color: var(--color-secondary);
+    font-family: var(--font-heading);
+    font-size: 2.6rem;
+    line-height: 1.05;
+    margin-top: 8rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .campaign-section {
+    width: calc(100% - 10rem);
+    max-width: 140rem;
+    padding: 4.5rem 7rem;
+    min-height: 36rem;
+    gap: 9rem;
+  }
+
+  .campaign-left {
+    flex: 1;
+  }
+
+  .campaign-content h1 {
+    font-size: 3rem;
+  }
+
+  .campaign-description {
+    font-size: 1.7rem;
+    max-width: 55rem;
+  }
+
+  .campaign-right {
+    align-self: flex-start;
+    margin-top: -3rem;
+    flex-basis: 25rem;
+    top: 4rem;
+    right: 6rem;
+    transform: translateX(2.5rem);
+  }
+
+  .campaign-right h2 {
+    font-size: 3.2rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .campaign-section {
+    width: calc(100% - 12rem);
+    padding: 4.5rem 8rem;
+    min-height: 38rem;
+  }
+
+  .campaign-content h1 {
+    font-size: 4rem;
+  }
+
+  .campaign-right {
+    flex-basis: 28rem;
+  }
+
+  .campaign-right h2 {
+    margin-top: -3.5rem;
+    transform: translateX(3rem);
+    margin-top: 10rem;
+    margin-right: 4rem;
+  }
 }
