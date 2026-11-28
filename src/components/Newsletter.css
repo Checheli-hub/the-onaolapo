@@ -68,6 +68,73 @@
   font-size: 1.4rem;
   font-weight: 600;
 }
+.newsletter-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.newsletter-input-group {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 0.4rem;
+  background-color: var(--color-white);
+  border-radius: 5rem;
+  box-sizing: border-box;
+}
+
+.newsletter-input-group input[type="email"] {
+  flex: 1;
+  min-width: 0;
+  width: 0;
+  padding: 1.2rem;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 1.3rem;
+}
+
+.newsletter-input-group button {
+  width: auto;
+  flex-shrink: 0;
+  white-space: nowrap;
+  padding: 1.2rem 1.5rem;
+  font-size: 1.2rem;
+}
+
+.newsletter-consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin: 0.5rem 0;
+  text-align: left;
+  font-size: 1.2rem;
+  line-height: 1.6;
+  cursor: pointer;
+}
+
+.newsletter-consent input[type="checkbox"] {
+  width: 1.7rem;
+  height: 1.7rem;
+  min-width: 1.7rem;
+  flex: 0 0 1.7rem;
+  margin: 0.2rem 0 0;
+  padding: 0;
+  accent-color: var(--color-primary);
+  cursor: pointer;
+}
+
+.newsletter-consent span {
+  flex: 1;
+}
+
+.newsletter-privacy {
+  margin: 0.5rem 0 0 1rem;
+  font-size: 1rem;
+  line-height: 1.5;
+  text-align: left;
+}
 
 @media (min-width: 768px) {
   .news-letter {
@@ -96,30 +163,60 @@
 
   .newsletter-form form {
     display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1.2rem;
+    padding: 0;
+    background: transparent;
+    border-radius: 0;
+  }
+
+  .newsletter-input-group {
+    display: flex;
     flex-direction: row;
     align-items: center;
-    gap: 0;
+    width: 100%;
     padding: 0.4rem;
     background-color: var(--color-white);
     border-radius: 5rem;
-  }
-
-  .newsletter-form input {
-    width: 0;
-    flex: 1 1 auto;
-    min-width: 0;
-    border: none;
     box-sizing: border-box;
-    background: transparent;
-    padding: 1.2rem;
   }
 
-  .newsletter-form button {
+  .newsletter-input-group input[type="email"] {
+    flex: 1;
+    width: 0;
+    min-width: 0;
+    padding: 1.2rem;
+    border: none;
+    border-radius: 5rem;
+    background: transparent;
+    box-sizing: border-box;
+  }
+
+  .newsletter-input-group button {
     width: auto;
     flex-shrink: 0;
     white-space: nowrap;
-    padding: 1.2rem 1rem;
+    padding: 1.2rem 1.5rem;
     font-size: 1.2rem;
+  }
+
+  .newsletter-form .newsletter-consent {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    width: 100%;
+    margin: 0.5rem 0;
+    text-align: left;
+  }
+
+  .newsletter-form .newsletter-consent input[type="checkbox"] {
+    width: 1.7rem;
+    height: 1.7rem;
+    min-width: 1.7rem;
+    flex: 0 0 1.7rem;
+    margin: 0.2rem 0 0;
+    padding: 0;
   }
 
   .newsletter-privacy {

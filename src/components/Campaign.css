@@ -52,7 +52,7 @@
   text-decoration: none;
 }
 
-.volunteer-link {
+.campaign.volunteer-link {
   color: var(--color-white);
   font-size: 1.5rem;
   font-weight: 600;

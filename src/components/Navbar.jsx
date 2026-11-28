@@ -6,10 +6,15 @@ import "./Navbar.css";
 
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
+
+  const closeMenu = () => {
+    setMenuOpen(false);
+  };
+
   return (
     <div className="nav-bar">
       <div className="onaolapo-logo">
-        <img src={logo} alt="the onaolapo's logo" />
+        <img src={logo} alt="The Onaolapo's logo" />
       </div>
 
       <div className={menuOpen ? "menu-open" : "menu-closed"}>
@@ -19,33 +24,46 @@ function Navbar() {
           aria-label={
             menuOpen ? "Close navigation menu" : "Open navigation menu"
           }
+          aria-expanded={menuOpen}
           onClick={() => setMenuOpen(!menuOpen)}
         >
           {menuOpen ? <FiX /> : <FiMenu />}
         </button>
 
-        <nav onClick={() => setMenuOpen(false)}>
+        <nav>
           <ul className="nav-links">
             <li>
-              <NavLink to="/">Home</NavLink>
+              <NavLink to="/" onClick={closeMenu}>
+                Home
+              </NavLink>
             </li>
             <li>
-              <NavLink to="/about">About Us</NavLink>
+              <NavLink to="/about" onClick={closeMenu}>
+                About Us
+              </NavLink>
             </li>
             <li>
-              <NavLink to="/episodes">Episodes</NavLink>
+              <NavLink to="/episodes" onClick={closeMenu}>
+                Episodes
+              </NavLink>
             </li>
             <li>
-              <NavLink to="/getInvolved">Get Involved</NavLink>
+              <NavLink to="/getInvolved" onClick={closeMenu}>
+                Get Involved
+              </NavLink>
             </li>
             <li>
-              <NavLink to="/impact">Impact</NavLink>
+              <NavLink to="/impact" onClick={closeMenu}>
+                Impact
+              </NavLink>
             </li>
             <li>
-              <NavLink to="/contact">Contact Us</NavLink>
+              <NavLink to="/contact" onClick={closeMenu}>
+                Contact Us
+              </NavLink>
             </li>
             <li>
-              <NavLink to="/getInvolved/fundraising">
+              <NavLink to="/getInvolved/fundraising" onClick={closeMenu}>
                 Support Our Mission
               </NavLink>
             </li>

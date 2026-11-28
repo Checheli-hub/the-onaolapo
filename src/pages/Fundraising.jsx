@@ -63,37 +63,94 @@ function Fundraising() {
           <p className="fundraising-eyebrow">MAKE A DIFFERENCE TODAY</p>
           <h2>Your Generosity Can Help Change Lives.</h2>
           <p>
-            You can support our mission through a direct bank transfer. Every
-            contribution is valued and goes towards supporting the work of The
-            Onaolapo.
+            You can support our mission through a direct bank transfer. Choose
+            the account that is most convenient for your location.
           </p>
           <p>
-            Thank you for choosing to stand with us in the fight for children's
-            safety, rights and wellbeing.
+            Whether you are giving from Nigeria or another country, every
+            contribution is valued and helps support the work of The Onaolapo.
+          </p>
+          <p>
+            Thank you for standing with us in the fight for children's safety,
+            rights and wellbeing.
           </p>
         </div>
 
-        <div className="fundraising-account-card">
-          <p className="fundraising-account-label">DONATION ACCOUNT DETAILS</p>
+        <div className="fundraising-accounts">
+          <div className="fundraising-account-card">
+            <div className="fundraising-account-heading">
+              <span className="fundraising-account-flag">🇳🇬</span>
+              <div>
+                <p className="fundraising-account-label">LOCAL DONATIONS</p>
+                <h3>Donate from Nigeria</h3>
+              </div>
+            </div>
 
-          <div className="fundraising-account-detail">
-            <span>Account Name</span>
-            <strong>Kudus Adeyinka Yusuf</strong>
+            <div className="fundraising-account-detail">
+              <span>Account Name</span>
+              <strong>Kudus Adeyinka Yusuf</strong>
+            </div>
+
+            <div className="fundraising-account-detail">
+              <span>Bank Name</span>
+              <strong>OPay</strong>
+            </div>
+
+            <div className="fundraising-account-detail">
+              <span>Account Number</span>
+              <strong className="fundraising-account-number">7015919347</strong>
+            </div>
+
+            <p className="fundraising-account-note">
+              For donations made within Nigeria.
+            </p>
           </div>
 
-          <div className="fundraising-account-detail">
-            <span>Bank Name</span>
-            <strong>OPay</strong>
-          </div>
+          <div className="fundraising-account-card">
+            <div className="fundraising-account-heading">
+              <span className="fundraising-account-flag">🌍</span>
+              <div>
+                <p className="fundraising-account-label">
+                  INTERNATIONAL DONATIONS
+                </p>
+                <h3>Donate from Outside Nigeria</h3>
+              </div>
+            </div>
 
-          <div className="fundraising-account-detail">
-            <span>Account Number</span>
-            <strong className="fundraising-account-number">7015919347</strong>
-          </div>
+            <div className="fundraising-account-detail">
+              <span>Account Name</span>
+              <strong>Kudus Adeyinka Yusuf</strong>
+            </div>
 
-          <p className="fundraising-account-note">
-            Thank you for your generosity and support.
-          </p>
+            <div className="fundraising-account-detail">
+              <span>Bank Name</span>
+              <strong>To be updated</strong>
+            </div>
+
+            <div className="fundraising-account-detail">
+              <span>Account Number</span>
+              <strong className="fundraising-account-number">7015919347</strong>
+            </div>
+
+            <div className="fundraising-account-detail">
+              <span>IBAN</span>
+              <strong>To be updated</strong>
+            </div>
+
+            <div className="fundraising-account-detail">
+              <span>SWIFT/BIC Code</span>
+              <strong>To be updated</strong>
+            </div>
+
+            <div className="fundraising-account-detail">
+              <span>Currency</span>
+              <strong>To be confirmed</strong>
+            </div>
+
+            <p className="fundraising-account-note">
+              International banking details will be updated when provided.
+            </p>
+          </div>
         </div>
       </section>
 

@@ -27,7 +27,6 @@ function App() {
         <Route path="/episodes" element={<Episodes />} />
         <Route path="/episodes/:id" element={<EpisodeDetails />} />
         <Route path="/getInvolved" element={<GetInvolved />} />
-        <Route path="/getInvolved" element={<GetInvolved />} />
         <Route path="/getInvolved/volunteer" element={<Volunteer />} />
         <Route path="/getInvolved/partnership" element={<Partnership />} />
         <Route path="/privacy-policy" element={<PrivacyPolicy />} />

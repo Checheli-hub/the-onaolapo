@@ -26,10 +26,13 @@ function Campaign() {
             <Button
               className="campaign-btn"
               text="Support this campaign ↗"
-              to="/support"
+              to="/getInvolved/fundraising"
             />
 
-            <Link to="/getInvolved" className="volunteer-link">
+            <Link
+              to="/getInvolved/volunteer"
+              className="campaign-volunteer-link"
+            >
               Volunteer today ↗
             </Link>
           </div>
