@@ -1,0 +1,118 @@
+.volunteer-section {
+  padding: 7rem 2rem;
+  background-color: var(--color-background);
+}
+
+.volunteer-container {
+  max-width: 120rem;
+  margin: 0 auto;
+}
+
+.volunteer-intro {
+  max-width: 70rem;
+  margin-bottom: 4rem;
+}
+
+.volunteer-eyebrow {
+  color: var(--color-green);
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: 0.15rem;
+  margin-bottom: 1.5rem;
+}
+
+.volunteer-intro h2 {
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+  font-size: clamp(2.8rem, 6vw, 4.5rem);
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+}
+
+.volunteer-intro > p:last-child {
+  color: var(--color-text-light);
+  font-size: 1.5rem;
+  line-height: 1.8;
+}
+
+.volunteer-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+.volunteer-card {
+  padding: 3rem 2.5rem;
+  background-color: var(--color-white);
+  border-radius: 1.5rem;
+  box-shadow: 0 0.5rem 2rem rgba(27, 58, 75, 0.07);
+}
+
+.volunteer-icon {
+  width: 5rem;
+  height: 5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: #eaf0e6;
+  color: var(--color-green);
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.volunteer-card h3 {
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+  font-size: 2.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.volunteer-card p {
+  color: var(--color-text-light);
+  font-size: 1.5rem;
+  line-height: 1.8;
+  margin-bottom: 2rem;
+}
+
+.volunteer-link {
+  display: inline-block;
+  color: var(--color-green);
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.volunteer-link:hover {
+  color: var(--color-secondary);
+}
+
+.volunteer-closing {
+  margin-top: 4rem;
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  line-height: 1.4;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .volunteer-section {
+    padding: 9rem 5%;
+  }
+
+  .volunteer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .volunteer-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .volunteer-card {
+    padding: 3.5rem;
+  }
+}

@@ -1,0 +1,36 @@
+.load-more-btn,
+.show-less-btn {
+  display: block;
+  margin: 2rem auto;
+  padding: 1.3rem 3rem;
+  border-radius: 3rem;
+  font-family: var(--font-body);
+  font-size: 1.4rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.load-more-btn {
+  border: 1px solid var(--color-green);
+  background: var(--color-green);
+  color: var(--color-white);
+}
+
+.load-more-btn:hover {
+  background: transparent;
+  color: var(--color-green);
+  transform: translateY(-2px);
+}
+
+.show-less-btn {
+  border: 1px solid var(--color-green);
+  background: transparent;
+  color: var(--color-green);
+}
+
+.show-less-btn:hover {
+  background: var(--color-green);
+  color: var(--color-white);
+  transform: translateY(-2px);
+}

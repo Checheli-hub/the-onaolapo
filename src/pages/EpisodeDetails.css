@@ -1,0 +1,153 @@
+.episode-details-page {
+  min-height: 100vh;
+  padding: 3rem 2rem 5rem;
+  background-color: var(--color-background);
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  color: var(--color-primary);
+  text-decoration: none;
+  font-size: 1.4rem;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.back-link:hover {
+  color: var(--color-secondary);
+}
+
+.episode-details-img {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 1.8rem;
+  background-color: #e8e2d5;
+  box-shadow: 0 1rem 2.5rem rgba(27, 58, 75, 0.12);
+}
+
+.episode-details-img img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  object-position: center top;
+}
+
+.episode-details-contents {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.6rem;
+  padding: 0.5rem 0;
+}
+
+.episode-details-contents h1 {
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+  font-size: clamp(3rem, 8vw, 4.2rem);
+  line-height: 1.15;
+  font-weight: 700;
+  margin: 0;
+}
+
+.episode-details-contents p {
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 1.5rem;
+  line-height: 1.8;
+  margin: 0;
+  max-width: 70rem;
+}
+
+.episode-details-contents p:first-of-type {
+  color: #a77b25;
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 0.12rem;
+  text-transform: uppercase;
+}
+
+.episode-details-contents p:last-of-type {
+  color: var(--color-text-light);
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.view-episodes-details {
+  color: var(--color-secondary);
+}
+
+@media (min-width: 768px) {
+  .episode-details-page {
+    padding: 4rem 5%;
+  }
+
+  .episode-details-img img {
+    aspect-ratio: 16 / 9;
+  }
+
+  .episode-details-contents h1 {
+    font-size: clamp(3.6rem, 5vw, 4.8rem);
+  }
+
+  .episode-details-contents p {
+    max-width: 70rem;
+  }
+}
+@media (min-width: 1024px) {
+  .episode-details-page {
+    max-width: 140rem;
+    margin: 0 auto;
+    padding: 5rem 4rem 7rem;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: start;
+    column-gap: 5rem;
+    row-gap: 3rem;
+  }
+
+  .back-link {
+    grid-column: 1 / -1;
+  }
+
+  .episode-details-img {
+    max-width: none;
+  }
+
+  .episode-details-img img {
+    aspect-ratio: 16 / 10;
+    object-fit: contain;
+    object-position: center top;
+  }
+
+  .episode-details-contents {
+    max-width: none;
+    padding: 1rem 0;
+    gap: 2rem;
+  }
+
+  .episode-details-contents h1 {
+    font-size: clamp(3.8rem, 3.5vw, 5rem);
+  }
+
+  .episode-details-contents p {
+    max-width: 70rem;
+    font-size: 1.6rem;
+    line-height: 1.8;
+  }
+}
+
+@media (min-width: 1200px) {
+  .episode-details-page {
+    column-gap: 7rem;
+  }
+
+  .episode-details-contents h1 {
+    font-size: 5rem;
+  }
+}

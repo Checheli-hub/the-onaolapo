@@ -1,4 +1,5 @@
 import React from "react";
+import noah from "../assets/images/noah.png";
 import VideoPlayButton from "../reusable/VideoPlayButton";
 import useVideoPlayer from "../hooks/useVideoPlayer";
 import HerVoice from "./HerVoice";
@@ -13,7 +14,8 @@ function Conversation({ videoSrc }) {
     handleVideoEnded,
     handleLoadedMetadata,
     duration,
-    formatDuration,
+    currentTime,
+    handleTimeUpdate,
   } = useVideoPlayer();
 
   return (
@@ -37,10 +39,12 @@ function Conversation({ videoSrc }) {
           <div className="video-wrapper">
             <video
               ref={videoRef}
+              poster={noah}
               className="video-player"
               playsInline
               onEnded={handleVideoEnded}
               onLoadedMetadata={handleLoadedMetadata}
+              onTimeUpdate={handleTimeUpdate}
             >
               <source src={videoSrc} type="video/mp4" />
             </video>
@@ -49,7 +53,8 @@ function Conversation({ videoSrc }) {
               className="video-play-btn"
               isPlaying={isPlaying}
               onToggle={handleVideoToggle}
-              duration={formatDuration()}
+              duration={duration}
+              currentTime={currentTime}
             />
           </div>
 

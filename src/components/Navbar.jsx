@@ -45,7 +45,9 @@ function Navbar() {
               <NavLink to="/contact">Contact Us</NavLink>
             </li>
             <li>
-              <NavLink to="/support">Support Our mission</NavLink>
+              <NavLink to="/getInvolved/fundraising">
+                Support Our Mission
+              </NavLink>
             </li>
           </ul>
         </nav>

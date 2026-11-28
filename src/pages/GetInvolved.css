@@ -1,0 +1,604 @@
+/*hero raising*/
+.get-involved-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 8rem 2rem 4rem;
+  background: var(--color-primary);
+  color: var(--color-white);
+}
+
+.get-involved-hero-inner {
+  max-width: 120rem;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: 5rem;
+}
+
+.get-involved-hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.get-involved-eyebrow,
+.section-eyebrow {
+  color: var(--color-green);
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: 0.18rem;
+  margin-bottom: 1.8rem;
+}
+
+.get-involved-eyebrow {
+  color: var(--color-secondary);
+}
+
+.get-involved-hero h1 {
+  max-width: 75rem;
+  font-family: var(--font-heading);
+  font-size: clamp(3.8rem, 8vw, 6.5rem);
+  line-height: 1.12;
+  margin-bottom: 2.5rem;
+}
+
+.get-involved-hero h1 span {
+  color: var(--color-secondary);
+}
+
+.get-involved-hero-description {
+  max-width: 60rem;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1.55rem;
+  line-height: 1.9;
+  margin-bottom: 3rem;
+}
+
+.get-involved-hero-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2rem;
+}
+
+.get-involved-primary-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.2rem;
+  padding: 1.5rem 2.5rem;
+  border-radius: 0.5rem;
+  background: var(--color-secondary);
+  color: var(--color-primary);
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.get-involved-primary-btn:hover {
+  background: var(--color-white);
+  transform: translateY(-0.3rem);
+}
+
+.get-involved-text-link {
+  color: var(--color-white);
+  font-size: 1.4rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.5rem;
+}
+
+.get-involved-hero-art {
+  position: relative;
+  min-height: 32rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-art-circle {
+  position: absolute;
+  border-radius: 50%;
+}
+
+.hero-art-circle-one {
+  width: 27rem;
+  height: 27rem;
+  background: rgba(217, 164, 65, 0.15);
+}
+
+.hero-art-circle-two {
+  width: 21rem;
+  height: 21rem;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.hero-art-content {
+  position: relative;
+  z-index: 1;
+  width: 22rem;
+  min-height: 22rem;
+  padding: 3rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--color-background);
+  color: var(--color-primary);
+  text-align: center;
+  box-shadow: 0 2rem 5rem rgba(0, 0, 0, 0.2);
+}
+
+.hero-art-icon {
+  color: var(--color-green);
+  font-size: 3.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.hero-art-content p {
+  color: var(--color-text-light);
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero-art-content h2 {
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  line-height: 1.2;
+}
+
+.hero-art-content span {
+  margin-top: 1rem;
+  font-size: 1rem;
+  color: var(--color-green);
+}
+
+.hero-art-label {
+  position: absolute;
+  right: 0;
+  bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 1rem;
+  letter-spacing: 0.12rem;
+}
+
+.hero-art-label span {
+  width: 0.8rem;
+  height: 0.8rem;
+  border-radius: 50%;
+  background: var(--color-secondary);
+}
+
+.get-involved-hero-bottom {
+  max-width: 120rem;
+  margin: 5rem auto 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.2rem;
+  color: var(--color-secondary);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.12rem;
+}
+
+.hero-bottom-line {
+  width: 3rem;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.35);
+}
+
+/*volunteer raising*/
+.volunteer-section {
+  padding: 7rem 2rem;
+  background: var(--color-background);
+}
+
+.volunteer-container {
+  max-width: 120rem;
+  margin: 0 auto;
+}
+
+.section-heading {
+  max-width: 72rem;
+  margin: 0 auto 4.5rem;
+  text-align: center;
+}
+
+.section-heading h2 {
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+  font-size: clamp(2.8rem, 6vw, 4.5rem);
+  line-height: 1.2;
+  margin-bottom: 1.8rem;
+}
+
+.section-heading > p:last-child {
+  color: var(--color-text-light);
+  font-size: 1.5rem;
+  line-height: 1.8;
+}
+
+.volunteer-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+.volunteer-card {
+  padding: 3rem 2.5rem;
+  border: 1px solid rgba(27, 58, 75, 0.08);
+  border-radius: 1.2rem;
+  background: var(--color-white);
+  box-shadow: 0 0.8rem 2.5rem rgba(27, 58, 75, 0.05);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.volunteer-card:hover {
+  transform: translateY(-0.6rem);
+  box-shadow: 0 1.5rem 3rem rgba(27, 58, 75, 0.1);
+}
+
+.volunteer-card-featured {
+  background: #eaf0e6;
+}
+
+.volunteer-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 2.5rem;
+}
+
+.volunteer-icon {
+  width: 5.5rem;
+  height: 5.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #eaf0e6;
+  color: var(--color-green);
+  font-size: 2.2rem;
+}
+
+.volunteer-card-featured .volunteer-icon {
+  background: var(--color-white);
+}
+
+.volunteer-card-top > span {
+  color: rgba(27, 58, 75, 0.25);
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.volunteer-card h3 {
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+  font-size: 2.3rem;
+  margin-bottom: 1.5rem;
+}
+
+.volunteer-card > p {
+  min-height: 10rem;
+  color: var(--color-text-light);
+  font-size: 1.45rem;
+  line-height: 1.8;
+  margin-bottom: 2.5rem;
+}
+
+.volunteer-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  color: var(--color-green);
+  font-size: 1.35rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.volunteer-link svg {
+  transition: transform 0.3s ease;
+}
+
+.volunteer-link:hover svg {
+  transform: translateX(0.5rem);
+}
+
+.volunteer-closing {
+  margin-top: 5rem;
+  text-align: center;
+}
+
+.volunteer-closing span {
+  color: var(--color-green);
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: 0.12rem;
+}
+
+.volunteer-closing h3 {
+  margin-top: 1rem;
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+  font-size: clamp(2.5rem, 5vw, 3.8rem);
+}
+
+/*partnership raising*/
+.partnership-section {
+  padding: 7rem 2rem;
+  background: #eaf0e6;
+}
+
+.partnership-container {
+  max-width: 120rem;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: 4rem;
+}
+
+.partnership-visual {
+  min-height: 27rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 1.5rem;
+  background: var(--color-primary);
+}
+
+.partnership-visual-circle {
+  width: 13rem;
+  height: 13rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(217, 164, 65, 0.5);
+  border-radius: 50%;
+  color: var(--color-secondary);
+  font-size: 6rem;
+}
+
+.partnership-visual-label {
+  margin-top: 2rem;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.18rem;
+}
+
+.partnership-content {
+  max-width: 65rem;
+}
+
+.partnership-content h2 {
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+  font-size: clamp(2.8rem, 6vw, 4.5rem);
+  line-height: 1.2;
+  margin-bottom: 2rem;
+}
+
+.partnership-content > p:not(.section-eyebrow) {
+  color: var(--color-text);
+  font-size: 1.5rem;
+  line-height: 1.9;
+  margin-bottom: 2.8rem;
+}
+
+.partnership-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.2rem;
+  padding: 1.5rem 2.5rem;
+  border-radius: 0.5rem;
+  background: var(--color-primary);
+  color: var(--color-white);
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.partnership-button:hover {
+  background: var(--color-green);
+}
+
+/*fund raising*/
+.fundraising-section {
+  padding: 7rem 2rem;
+  overflow: hidden;
+  background: var(--color-primary);
+  color: var(--color-white);
+}
+
+.fundraising-container {
+  max-width: 120rem;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: 4rem;
+}
+
+.fundraising-eyebrow {
+  color: var(--color-secondary);
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: 0.18rem;
+  margin-bottom: 1.8rem;
+}
+
+.fundraising-content h2 {
+  max-width: 65rem;
+  font-family: var(--font-heading);
+  font-size: clamp(3rem, 6vw, 4.8rem);
+  line-height: 1.2;
+  margin-bottom: 2rem;
+}
+
+.fundraising-content > p:not(.fundraising-eyebrow) {
+  max-width: 65rem;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1.5rem;
+  line-height: 1.9;
+  margin-bottom: 3rem;
+}
+
+.fundraising-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.2rem;
+  padding: 1.5rem 2.5rem;
+  border-radius: 0.5rem;
+  background: var(--color-secondary);
+  color: var(--color-primary);
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.fundraising-button:hover {
+  background: var(--color-white);
+}
+
+.fundraising-art {
+  min-height: 25rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 1.5rem;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.fundraising-art-circle {
+  width: 11rem;
+  height: 11rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(217, 164, 65, 0.15);
+  color: var(--color-secondary);
+  font-size: 4.5rem;
+  margin-bottom: 2rem;
+}
+
+.fundraising-art > p {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 1.4rem;
+}
+
+.fundraising-art h3 {
+  color: var(--color-secondary);
+  font-family: var(--font-heading);
+  font-size: 3rem;
+  margin-top: 0.5rem;
+}
+
+@media (min-width: 768px) {
+  .get-involved-hero {
+    padding: 10rem 5% 5rem;
+  }
+
+  .get-involved-hero-inner {
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 3rem;
+  }
+
+  .get-involved-hero-actions {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .get-involved-hero-art {
+    min-height: 35rem;
+  }
+
+  .get-involved-hero-bottom {
+    justify-content: flex-start;
+  }
+
+  .volunteer-section,
+  .partnership-section,
+  .fundraising-section {
+    padding: 9rem 5%;
+  }
+
+  .volunteer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.5rem;
+  }
+
+  .partnership-container {
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 5rem;
+  }
+
+  .fundraising-container {
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .get-involved-hero {
+    padding-top: 12rem;
+    padding-bottom: 6rem;
+  }
+
+  .get-involved-hero-inner {
+    gap: 7rem;
+  }
+
+  .get-involved-hero-art {
+    min-height: 40rem;
+  }
+
+  .hero-art-circle-one {
+    width: 34rem;
+    height: 34rem;
+  }
+
+  .hero-art-circle-two {
+    width: 27rem;
+    height: 27rem;
+  }
+
+  .hero-art-content {
+    width: 27rem;
+    min-height: 27rem;
+  }
+
+  .hero-art-content h2 {
+    font-size: 3rem;
+  }
+
+  .volunteer-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .volunteer-card {
+    padding: 3.5rem;
+  }
+
+  .partnership-visual {
+    min-height: 35rem;
+  }
+
+  .fundraising-art {
+    min-height: 30rem;
+  }
+}

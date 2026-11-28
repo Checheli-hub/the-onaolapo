@@ -1,4 +1,5 @@
 import React from "react";
+import goldie from "../assets/images/goldie.jpg";
 import VideoPlayButton from "../reusable/VideoPlayButton";
 import useVideoPlayer from "../hooks/useVideoPlayer";
 
@@ -10,7 +11,8 @@ function HerVoice({ videoSrc }) {
     handleVideoEnded,
     handleLoadedMetadata,
     duration,
-    formatDuration,
+    currentTime,
+    handleTimeUpdate,
   } = useVideoPlayer();
 
   return (
@@ -20,9 +22,11 @@ function HerVoice({ videoSrc }) {
           <video
             ref={videoRef}
             className="video-player"
+            poster={goldie}
             playsInline
             onEnded={handleVideoEnded}
             onLoadedMetadata={handleLoadedMetadata}
+            onTimeUpdate={handleTimeUpdate}
           >
             <source src={videoSrc} type="video/mp4" />
           </video>
@@ -30,7 +34,8 @@ function HerVoice({ videoSrc }) {
             className="video-play-btn"
             isPlaying={isPlaying}
             onToggle={handleVideoToggle}
-            duration={formatDuration()}
+            duration={duration}
+            currentTime={currentTime}
           />
         </div>
         <div className="hervoice-bottom">

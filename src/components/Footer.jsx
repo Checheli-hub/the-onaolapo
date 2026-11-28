@@ -55,8 +55,8 @@ function Footer() {
           <div className="footer-policies">
             <Link to="/privacy-policy">Privacy Policy</Link>
             <span>·</span>
-            <Link to="/terms">Terms</Link>
-            <Link to="/child-protection-policy">Child Protection Policy</Link>
+            <Link to="/terms-and-conditions">Terms & Conditions</Link>
+            <span>·</span>
           </div>
 
           <p className="copyright">

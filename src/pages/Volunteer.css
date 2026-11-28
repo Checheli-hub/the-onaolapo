@@ -1,0 +1,316 @@
+.volunteer-page {
+  background: var(--color-background, #faf8f2);
+  color: var(--color-text, #24323d);
+  font-family: var(--font-body, "Inter", sans-serif);
+}
+
+.volunteer-hero {
+  min-height: 48rem;
+  display: flex;
+  align-items: center;
+  padding: 8rem 7%;
+  background: linear-gradient(120deg, #102f29, #1b3a4b);
+  color: #fff;
+}
+
+.volunteer-hero-content {
+  max-width: 75rem;
+}
+
+.volunteer-eyebrow {
+  color: #d9a441;
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: 0.2rem;
+  margin-bottom: 1.8rem;
+}
+
+.volunteer-hero h1 {
+  max-width: 70rem;
+  font-family: var(--font-heading, "Playfair Display", serif);
+  font-size: clamp(3.8rem, 6vw, 6.5rem);
+  line-height: 1.12;
+  margin-bottom: 2rem;
+}
+
+.volunteer-hero-content > p:not(.volunteer-eyebrow) {
+  max-width: 58rem;
+  font-size: 1.7rem;
+  line-height: 1.8;
+  color: #e5ece8;
+  margin-bottom: 3rem;
+}
+
+.volunteer-hero-btn,
+.volunteer-bottom a {
+  display: inline-block;
+  padding: 1.5rem 2.8rem;
+  border-radius: 0.5rem;
+  background: #d9a441;
+  color: #172f29;
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.volunteer-hero-btn:hover,
+.volunteer-bottom a:hover {
+  background: #e9b44c;
+  transform: translateY(-2px);
+}
+
+.volunteer-why {
+  padding: 8rem 7%;
+}
+
+.volunteer-why-content {
+  max-width: 75rem;
+  margin: 0 auto 4.5rem;
+  text-align: center;
+}
+
+.volunteer-why h2,
+.volunteer-form-intro h2,
+.volunteer-bottom h2 {
+  font-family: var(--font-heading, "Playfair Display", serif);
+  font-size: clamp(3rem, 4vw, 4.5rem);
+  line-height: 1.2;
+  color: var(--color-primary, #1b3a4b);
+  margin-bottom: 1.8rem;
+}
+
+.volunteer-why-content > p:last-child,
+.volunteer-form-intro > p:last-child {
+  font-size: 1.6rem;
+  line-height: 1.8;
+  color: var(--color-text-light, #6b7280);
+}
+
+.volunteer-opportunities {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  max-width: 115rem;
+  margin: 0 auto;
+}
+
+.volunteer-opportunities article {
+  padding: 3rem;
+  background: #fff;
+  border-radius: 1rem;
+  border: 1px solid #e6e9e4;
+  box-shadow: 0 0.8rem 2.5rem rgba(16, 47, 41, 0.05);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.volunteer-opportunities article:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 1.2rem 3rem rgba(16, 47, 41, 0.1);
+}
+
+.volunteer-opportunities h3 {
+  color: var(--color-primary, #1b3a4b);
+  font-size: 2rem;
+  margin-bottom: 1.2rem;
+}
+
+.volunteer-opportunities p {
+  color: var(--color-text-light, #6b7280);
+  font-size: 1.5rem;
+  line-height: 1.8;
+}
+
+.volunteer-application {
+  padding: 8rem 7%;
+  background: #eaf0e6;
+}
+
+.volunteer-form-intro {
+  max-width: 70rem;
+  margin: 0 auto 4rem;
+  text-align: center;
+}
+
+.volunteer-form {
+  max-width: 90rem;
+  margin: 0 auto;
+  padding: 4rem;
+  background: #fff;
+  border-radius: 1.2rem;
+  box-shadow: 0 1rem 3.5rem rgba(16, 47, 41, 0.07);
+}
+
+.volunteer-form-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
+}
+
+.volunteer-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.volunteer-full-width {
+  grid-column: 1 / -1;
+}
+
+.volunteer-form-group label {
+  color: var(--color-primary, #1b3a4b);
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.volunteer-form-group input,
+.volunteer-form-group textarea {
+  width: 100%;
+  padding: 1.5rem;
+  border: 1px solid #d9dfd8;
+  border-radius: 0.6rem;
+  outline: none;
+  background: #fafbf9;
+  color: var(--color-text, #24323d);
+  font-family: inherit;
+  font-size: 1.5rem;
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.volunteer-form-group input:focus,
+.volunteer-form-group textarea:focus {
+  border-color: #00794f;
+  box-shadow: 0 0 0 0.3rem rgba(0, 121, 79, 0.1);
+}
+
+.volunteer-form-group textarea {
+  resize: vertical;
+  min-height: 12rem;
+  line-height: 1.6;
+}
+
+.volunteer-form-group input::placeholder,
+.volunteer-form-group textarea::placeholder {
+  color: #929b95;
+}
+
+.volunteer-submit-btn,
+.volunteer-success button {
+  display: inline-block;
+  margin-top: 2.5rem;
+  padding: 1.5rem 3rem;
+  border: none;
+  border-radius: 0.5rem;
+  background: #00794f;
+  color: #fff;
+  font-family: inherit;
+  font-size: 1.5rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.volunteer-submit-btn:hover,
+.volunteer-success button:hover {
+  background: #005f3e;
+}
+
+.volunteer-submit-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.volunteer-form-note {
+  margin-top: 1.5rem;
+  color: #737e76;
+  font-size: 1.3rem;
+  line-height: 1.6;
+}
+
+.volunteer-error {
+  margin-top: 2rem;
+  color: #b42318;
+  font-size: 1.4rem;
+  line-height: 1.6;
+}
+
+.volunteer-success {
+  max-width: 75rem;
+  margin: 0 auto;
+  padding: 4rem;
+  border-radius: 1rem;
+  background: #fff;
+  text-align: center;
+  box-shadow: 0 1rem 3.5rem rgba(16, 47, 41, 0.07);
+}
+
+.volunteer-success h3 {
+  color: #00794f;
+  font-family: var(--font-heading, "Playfair Display", serif);
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+}
+
+.volunteer-success p {
+  color: var(--color-text-light, #6b7280);
+  font-size: 1.6rem;
+  line-height: 1.8;
+}
+
+.volunteer-bottom {
+  padding: 8rem 7%;
+  text-align: center;
+}
+
+.volunteer-bottom p {
+  max-width: 65rem;
+  margin: 0 auto 2.5rem;
+  color: var(--color-text-light, #6b7280);
+  font-size: 1.6rem;
+  line-height: 1.8;
+}
+
+@media (min-width: 700px) {
+  .volunteer-opportunities {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .volunteer-form-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .volunteer-opportunities {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .volunteer-hero {
+    min-height: 55rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .volunteer-hero,
+  .volunteer-why,
+  .volunteer-application,
+  .volunteer-bottom {
+    padding: 6rem 5%;
+  }
+
+  .volunteer-form {
+    padding: 2.2rem;
+  }
+
+  .volunteer-success {
+    padding: 2.5rem 2rem;
+  }
+
+  .volunteer-submit-btn {
+    width: 100%;
+  }
+}

@@ -1,6 +1,7 @@
 import React from "react";
 import useVideoPlayer from "../hooks/useVideoPlayer";
 import VideoPlayButton from "../reusable/VideoPlayButton";
+import goldthumb from "../assets/images/goldthumb.jpg";
 import { FaArrowUpRightFromSquare } from "react-icons/fa6";
 import "./StorySection.css";
 
@@ -12,7 +13,8 @@ function StorySection({ videoSrc }) {
     handleVideoEnded,
     handleLoadedMetadata,
     duration,
-    formatDuration,
+    currentTime,
+    handleTimeUpdate,
   } = useVideoPlayer();
 
   return (
@@ -28,17 +30,20 @@ function StorySection({ videoSrc }) {
           <VideoPlayButton
             isPlaying={isPlaying}
             onToggle={handleVideoToggle}
-            duration={formatDuration()}
+            duration={duration}
+            currentTime={currentTime}
             className="video-duration"
           />
         </div>
         <div>
           <video
             ref={videoRef}
+            poster={goldthumb}
             className="video-player"
             playsInline
             onEnded={handleVideoEnded}
             onLoadedMetadata={handleLoadedMetadata}
+            onTimeUpdate={handleTimeUpdate}
           >
             <source src={videoSrc} type="video/mp4" />
           </video>

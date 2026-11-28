@@ -90,6 +90,7 @@
   height: 22rem;
   object-fit: cover;
   border-radius: 1rem;
+  object-position: center top;
 }
 
 .hero-image-label {

@@ -1,0 +1,293 @@
+.fundraising-page {
+  background: var(--color-background, #faf8f2);
+  color: var(--color-text, #24323d);
+  font-family: var(--font-body, "Inter", sans-serif);
+}
+
+.fundraising-hero {
+  min-height: 48rem;
+  display: flex;
+  align-items: center;
+  padding: 8rem 7%;
+  background: linear-gradient(120deg, #102f29, #1b3a4b);
+  color: #fff;
+}
+
+.fundraising-hero-content {
+  max-width: 80rem;
+}
+
+.fundraising-eyebrow {
+  color: #d9a441;
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: 0.2rem;
+  margin-bottom: 1.8rem;
+}
+
+.fundraising-hero h1 {
+  max-width: 75rem;
+  font-family: var(--font-heading, "Playfair Display", serif);
+  font-size: clamp(3.8rem, 6vw, 6.5rem);
+  line-height: 1.12;
+  margin-bottom: 2rem;
+}
+
+.fundraising-hero-content > p:not(.fundraising-eyebrow) {
+  max-width: 65rem;
+  color: #e5ece8;
+  font-size: 1.7rem;
+  line-height: 1.8;
+  margin-bottom: 3rem;
+}
+
+.fundraising-hero-btn,
+.fundraising-thank-you a {
+  display: inline-block;
+  padding: 1.5rem 2.8rem;
+  border-radius: 0.5rem;
+  background: #d9a441;
+  color: #172f29;
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.fundraising-hero-btn:hover,
+.fundraising-thank-you a:hover {
+  background: #e9b44c;
+  transform: translateY(-2px);
+}
+
+.fundraising-intro {
+  max-width: 85rem;
+  margin: 0 auto;
+  padding: 8rem 5% 4rem;
+  text-align: center;
+}
+
+.fundraising-intro h2,
+.fundraising-donation-content h2,
+.fundraising-thank-you h2 {
+  color: var(--color-primary, #1b3a4b);
+  font-family: var(--font-heading, "Playfair Display", serif);
+  font-size: clamp(3rem, 4vw, 4.5rem);
+  line-height: 1.2;
+  margin-bottom: 1.8rem;
+}
+
+.fundraising-intro > p:last-child,
+.fundraising-donation-content > p:last-child {
+  color: var(--color-text-light, #6b7280);
+  font-size: 1.6rem;
+  line-height: 1.8;
+}
+
+.fundraising-impact {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  max-width: 115rem;
+  margin: 0 auto;
+  padding: 3rem 7% 8rem;
+}
+
+.fundraising-impact-card {
+  padding: 3.5rem 3rem;
+  background: #fff;
+  border: 1px solid #e6e9e4;
+  border-radius: 1rem;
+  box-shadow: 0 0.8rem 2.5rem rgba(16, 47, 41, 0.05);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.fundraising-impact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 1.2rem 3rem rgba(16, 47, 41, 0.1);
+}
+
+.fundraising-icon {
+  color: #00794f;
+  font-size: 1.5rem;
+  font-weight: 800;
+  margin-bottom: 2rem;
+}
+
+.fundraising-impact-card h3 {
+  color: var(--color-primary, #1b3a4b);
+  font-family: var(--font-heading, "Playfair Display", serif);
+  font-size: 2.3rem;
+  line-height: 1.3;
+  margin-bottom: 1.5rem;
+}
+
+.fundraising-impact-card p {
+  color: var(--color-text-light, #6b7280);
+  font-size: 1.5rem;
+  line-height: 1.8;
+}
+
+.fundraising-donation {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 4rem;
+  align-items: center;
+  padding: 8rem 7%;
+  background: #eaf0e6;
+}
+
+.fundraising-donation-content {
+  max-width: 65rem;
+}
+
+.fundraising-account-card {
+  width: 100%;
+  max-width: 55rem;
+  margin: 0 auto;
+  padding: 3.5rem;
+  background: #fff;
+  border-radius: 1.2rem;
+  box-shadow: 0 1rem 3.5rem rgba(16, 47, 41, 0.08);
+}
+
+.fundraising-account-label {
+  display: inline-block;
+  margin-bottom: 2.5rem;
+  padding: 0.8rem 1.2rem;
+  border-radius: 0.4rem;
+  background: #fff3d9;
+  color: #825b0a;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.fundraising-account-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  padding: 1.8rem 0;
+  border-bottom: 1px solid #e7ebe6;
+}
+
+.fundraising-account-detail span {
+  color: #737e76;
+  font-size: 1.4rem;
+}
+
+.fundraising-account-detail strong {
+  color: var(--color-primary, #1b3a4b);
+  font-size: 1.7rem;
+  overflow-wrap: anywhere;
+}
+
+.fundraising-account-detail .fundraising-account-number {
+  color: #00794f;
+  font-size: 2.5rem;
+  letter-spacing: 0.15rem;
+}
+
+.fundraising-account-note {
+  margin-top: 2rem;
+  color: #737e76;
+  font-size: 1.3rem;
+  line-height: 1.7;
+}
+
+.fundraising-confirmation {
+  padding: 7rem 7%;
+  text-align: center;
+  background: #fff;
+}
+
+.fundraising-confirmation h2 {
+  color: var(--color-primary, #1b3a4b);
+  font-family: var(--font-heading, "Playfair Display", serif);
+  font-size: clamp(3rem, 4vw, 4.5rem);
+  line-height: 1.2;
+  margin-bottom: 1.8rem;
+}
+
+.fundraising-confirmation > p:not(.fundraising-eyebrow) {
+  max-width: 68rem;
+  margin: 0 auto 2.5rem;
+  color: var(--color-text-light, #6b7280);
+  font-size: 1.6rem;
+  line-height: 1.8;
+}
+
+.fundraising-confirmation a {
+  display: inline-block;
+  padding: 1.5rem 2.8rem;
+  border-radius: 0.5rem;
+  background: #00794f;
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.fundraising-confirmation a:hover {
+  background: #005f3e;
+  transform: translateY(-2px);
+}
+
+.fundraising-thank-you {
+  padding: 8rem 7%;
+  text-align: center;
+}
+
+.fundraising-thank-you p {
+  max-width: 68rem;
+  margin: 0 auto 2.5rem;
+  color: var(--color-text-light, #6b7280);
+  font-size: 1.6rem;
+  line-height: 1.8;
+}
+
+@media (min-width: 768px) {
+  .fundraising-impact {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .fundraising-donation {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 1024px) {
+  .fundraising-impact {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .fundraising-hero {
+    min-height: 55rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .fundraising-hero {
+    padding-left: max(7%, calc((100% - 120rem) / 2));
+  }
+}
+
+@media (max-width: 767px) {
+  .fundraising-hero,
+  .fundraising-donation,
+  .fundraising-thank-you,
+  .fundraising-confirmation {
+    padding: 6rem 5%;
+  }
+
+  .fundraising-account-card {
+    padding: 2.5rem 2rem;
+  }
+
+  .fundraising-confirmation a {
+    width: 100%;
+    max-width: 32rem;
+  }
+}

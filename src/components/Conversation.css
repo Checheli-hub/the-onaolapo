@@ -43,6 +43,10 @@
 
 .video-wrapper {
   position: relative;
+  height: 45rem;
+}
+.video-player {
+  object-position: center top;
 }
 
 .video-wrapper .video-play-btn {
@@ -151,7 +155,7 @@
   }
 
   .video-wrapper {
-    height: 20rem;
+    height: 44rem;
   }
 
   .video-player {
@@ -159,6 +163,7 @@
     height: 100%;
     display: block;
     object-fit: cover;
+    object-position: center 20%;
   }
 
   .conversation-bottom h3,

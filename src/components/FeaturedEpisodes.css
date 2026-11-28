@@ -1,0 +1,79 @@
+.featured-episodes-section {
+  background-color: #fbf9f2;
+  padding: 2rem;
+}
+
+.video-text-wrapper {
+  background-color: #142e2a;
+  border-radius: 2rem;
+  color: white;
+  overflow: hidden;
+}
+
+.featured-episodes-video {
+  width: 100%;
+}
+.featured-episodes-video video {
+  width: 100%;
+  display: block;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  border-radius: 1rem;
+}
+
+.featured-episodes-video {
+  position: relative;
+}
+
+.episode-video-player {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center 16%;
+}
+
+.episode-video-duration {
+  position: absolute;
+  bottom: 1rem;
+  left: 1rem;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  width: fit-content;
+  padding: 0.8rem 1.4rem;
+  border-radius: 50px;
+  border: none;
+  background: var(--color-secondary);
+  color: var(--color-primary);
+  font-size: 1.2rem;
+  cursor: pointer;
+  margin-bottom: 0;
+}
+
+.featured-episodes-texts {
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+}
+
+.featured-conversation {
+  color: var(--color-secondary);
+  font-size: 1.2rem;
+  margin: 1rem 0 2rem 0;
+}
+
+.featured-heading {
+  font-size: 3rem;
+  line-height: 1.2;
+  margin-bottom: 2rem;
+  white-space: pre-line;
+}
+
+.featured-paragraphs {
+  margin-bottom: 2rem;
+}
+.featured-duration {
+  margin-bottom: 2rem;
+}
