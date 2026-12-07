@@ -116,7 +116,9 @@
   .podcast-description p {
     font-size: 1.7rem;
     line-height: 1.8;
-    max-width: 45rem;
+    width: 100%;
+    max-width: 30rem;
+    white-space: normal;
   }
 
   .podcast-cards {

@@ -1,0 +1,153 @@
+.admin-settings {
+  width: 100%;
+  margin-top: 3rem;
+}
+
+.settings-heading {
+  margin-bottom: 2.5rem;
+}
+
+.settings-heading h2 {
+  font-size: 2.2rem;
+  margin-bottom: 0.8rem;
+}
+
+.settings-heading p {
+  font-size: 1.4rem;
+  color: #64716f;
+}
+
+.settings-card {
+  background: #fff;
+  padding: 2.5rem;
+  border-radius: 1rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 12px rgba(16, 47, 41, 0.05);
+}
+
+.settings-card-heading {
+  margin-bottom: 2rem;
+}
+
+.settings-card-heading h3,
+.settings-security h3 {
+  font-size: 1.8rem;
+  margin-bottom: 0.7rem;
+  color: #102f29;
+}
+
+.settings-card-heading p,
+.settings-security p {
+  font-size: 1.4rem;
+  line-height: 1.6;
+  color: #64716f;
+}
+
+.settings-email,
+.settings-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-bottom: 2rem;
+}
+
+.settings-email label,
+.settings-field label {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.settings-email input,
+.settings-field input {
+  width: 100%;
+  padding: 1.2rem;
+  border: 1px solid #d8ded9;
+  border-radius: 0.6rem;
+  outline: none;
+  font-size: 1.4rem;
+  color: #24323d;
+  background: #fff;
+}
+
+.settings-email input:focus,
+.settings-field input:focus {
+  border-color: #00794f;
+}
+
+.settings-email input[readonly] {
+  background: #f3f5f1;
+  cursor: not-allowed;
+}
+
+.settings-email small,
+.settings-field small {
+  font-size: 1.2rem;
+  color: #718078;
+}
+
+.settings-submit {
+  padding: 1.2rem 2rem;
+  border: none;
+  border-radius: 0.6rem;
+  background: #102f29;
+  color: #fff;
+  font-size: 1.4rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.settings-submit:hover {
+  background: #1b3a4b;
+}
+
+.settings-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.settings-security {
+  padding: 2rem;
+  background: #eaf0e6;
+  border-left: 4px solid #00794f;
+  border-radius: 0.6rem;
+}
+
+.settings-toast {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.3rem 1.5rem;
+  margin-bottom: 2rem;
+  border-radius: 0.6rem;
+  font-size: 1.4rem;
+}
+
+.settings-toast.success {
+  background: #eaf0e6;
+  color: #00794f;
+}
+
+.settings-toast.error {
+  background: #fcebea;
+  color: #b42318;
+}
+
+.settings-toast button {
+  border: none;
+  background: transparent;
+  color: inherit;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+@media (max-width: 480px) {
+  .settings-card {
+    padding: 1.8rem;
+  }
+
+  .settings-submit {
+    width: 100%;
+  }
+}

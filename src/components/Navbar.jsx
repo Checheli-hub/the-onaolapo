@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import { FiMenu, FiX } from "react-icons/fi";
 import { NavLink } from "react-router-dom";
 import logo from "../assets/images/logo.png";
@@ -7,12 +7,27 @@ import "./Navbar.css";
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
 
+  const navRef = useRef(null);
+
+  useEffect(() => {
+    const handleOutsideClick = (event) => {
+      if (navRef.current && !navRef.current.contains(event.target)) {
+        setMenuOpen(false);
+      }
+    };
+
+    document.addEventListener("mousedown", handleOutsideClick);
+
+    return () => {
+      document.removeEventListener("mousedown", handleOutsideClick);
+    };
+  }, []);
   const closeMenu = () => {
     setMenuOpen(false);
   };
 
   return (
-    <div className="nav-bar">
+    <div className="nav-bar" ref={navRef}>
       <div className="onaolapo-logo">
         <img src={logo} alt="The Onaolapo's logo" />
       </div>

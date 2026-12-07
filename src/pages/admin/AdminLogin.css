@@ -1,0 +1,140 @@
+.admin-login-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  background: #102f29;
+  font-family: "Inter", sans-serif;
+}
+
+.admin-login-card {
+  width: 100%;
+  max-width: 450px;
+  padding: 4rem 3rem;
+  background: #fff;
+  border-radius: 1.2rem;
+  box-shadow: 0 1.5rem 5rem rgba(0, 0, 0, 0.2);
+}
+
+.admin-login-brand {
+  text-align: center;
+  margin-bottom: 3.5rem;
+}
+
+.admin-login-line {
+  display: block;
+  width: 4rem;
+  height: 0.4rem;
+  margin: 0 auto 1.5rem;
+  background: #d9a441;
+  border-radius: 1rem;
+}
+
+.admin-login-brand h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 2.8rem;
+  color: #102f29;
+}
+
+.admin-login-brand p {
+  margin-top: 0.8rem;
+  color: #00794f;
+  font-size: 1.1rem;
+  letter-spacing: 0.2rem;
+}
+
+.admin-login-heading {
+  margin-bottom: 2.5rem;
+}
+
+.admin-login-heading h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 2.8rem;
+  color: #24323d;
+  margin-bottom: 0.8rem;
+}
+
+.admin-login-heading p {
+  color: #68757c;
+  font-size: 1.4rem;
+  line-height: 1.6;
+}
+
+.admin-login-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-bottom: 2rem;
+}
+
+.admin-login-field label {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #24323d;
+}
+
+.admin-login-field input {
+  width: 100%;
+  padding: 1.3rem;
+  border: 1px solid #ddd;
+  border-radius: 0.6rem;
+  outline: none;
+  font-size: 1.4rem;
+  font-family: inherit;
+}
+
+.admin-login-field input:focus {
+  border-color: #00794f;
+  box-shadow: 0 0 0 0.2rem rgba(0, 121, 79, 0.1);
+}
+
+.admin-login-error {
+  margin-bottom: 1.5rem;
+  color: #c0392b;
+  font-size: 1.3rem;
+}
+
+.admin-login-card form button {
+  width: 100%;
+  padding: 1.4rem;
+  margin-top: 0.5rem;
+  border: none;
+  border-radius: 0.6rem;
+  background: #00794f;
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.admin-login-card form button:hover {
+  background: #102f29;
+}
+
+.admin-login-card form button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.admin-login-footer {
+  margin-top: 3rem;
+  text-align: center;
+  color: #899397;
+  font-size: 1.2rem;
+}
+
+@media (max-width: 480px) {
+  .admin-login-card {
+    padding: 3rem 2rem;
+  }
+
+  .admin-login-brand h2 {
+    font-size: 2.4rem;
+  }
+
+  .admin-login-heading h1 {
+    font-size: 2.4rem;
+  }
+}

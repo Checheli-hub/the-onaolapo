@@ -35,26 +35,17 @@ function Partnership() {
     setError("");
 
     try {
-      const response = await fetch(
-        "https://formsubmit.co/ajax/abdulkudusyusuf79@gmail.com",
-        {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-            Accept: "application/json",
-          },
-          body: JSON.stringify({
-            ...formData,
-            _subject: "New Partnership Enquiry - The Onaolapo",
-            _template: "table",
-            _replyto: formData.email,
-          }),
+      const response = await fetch("http://localhost:5000/api/partnership", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
         },
-      );
+        body: JSON.stringify(formData),
+      });
 
       const result = await response.json();
 
-      if (!response.ok || String(result.success) !== "true") {
+      if (!response.ok) {
         throw new Error(
           result.message || "Your enquiry could not be sent. Please try again.",
         );

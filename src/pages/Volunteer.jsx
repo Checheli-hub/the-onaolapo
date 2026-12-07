@@ -35,31 +35,21 @@ function Volunteer() {
     setError("");
 
     try {
-      const response = await fetch(
-        "https://formsubmit.co/ajax/abdulkudusyusuf79@gmail.com",
-        {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-            Accept: "application/json",
-          },
-          body: JSON.stringify({
-            ...formData,
-            _subject: "New Volunteer Application - The Onaolapo",
-            _template: "table",
-            _replyto: formData.email,
-          }),
+      const response = await fetch("http://localhost:5000/api/volunteer", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
         },
-      );
+        body: JSON.stringify(formData),
+      });
 
       const result = await response.json();
 
-      if (
-        !response.ok ||
-        (result.success !== true && result.success !== "true")
-      ) {
+      if (!response.ok) {
         throw new Error(
-          "Your application could not be sent. Please try again.",
+          result.message ||
+            "Your application could not be sent. Please try again.",
         );
       }
 
@@ -71,7 +61,6 @@ function Volunteer() {
       setIsSubmitting(false);
     }
   };
-
   return (
     <main className="volunteer-page">
       <section className="volunteer-hero">

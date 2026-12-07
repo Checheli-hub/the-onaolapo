@@ -26,7 +26,7 @@ function Footer() {
 
           <div className="footer-column">
             <h3>Take action</h3>
-            <Link to="/support">Donate</Link>
+            <Link to="/getInvolved/fundraising">Donates</Link>
             <Link to="/getInvolved">Volunteer</Link>
             <Link to="/getInvolved">Partner with us</Link>
           </div>
@@ -66,7 +66,7 @@ function Footer() {
           </p>
 
           <p className="footer-credit">
-            Built by{" "}
+            Built by
             <a
               href="https://abdulkudus-portfolio.netlify.app/"
               target="_blank"

@@ -16,7 +16,7 @@ function EpisodesHero() {
           </p>
 
           <p className="podcast-preview">
-            PREVIEW COLLECTION · SAMPLE EPISODE TITLES AND RUNTIMES
+            DISCOVER THE CONVERSATIONS · EXPLORE THE EPISODES
           </p>
         </div>
       </div>

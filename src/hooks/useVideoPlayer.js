@@ -1,75 +1,60 @@
-import { useRef, useState } from "react";
+import { useState, useRef, useCallback } from "react";
 
-let activeVideo = null;
-let activeSetIsPlaying = null;
-
-const useVideoPlayer = () => {
+function useVideoPlayer() {
   const videoRef = useRef(null);
+
   const [isPlaying, setIsPlaying] = useState(false);
   const [duration, setDuration] = useState(0);
   const [currentTime, setCurrentTime] = useState(0);
 
-  const handleLoadedMetadata = () => {
+  const handleVideoToggle = useCallback(() => {
     const video = videoRef.current;
 
-    if (video) {
-      setDuration(video.duration);
+    if (!video) return;
+
+    if (video.paused) {
+      video.play().catch((error) => {
+        console.error("Video playback failed:", error);
+      });
+    } else {
+      video.pause();
     }
-  };
+  }, []);
 
-  const handleTimeUpdate = () => {
-    const video = videoRef.current;
+  const handleVideoPlay = useCallback(() => {
+    setIsPlaying(true);
+  }, []);
 
-    if (video) {
-      setCurrentTime(video.currentTime);
-    }
-  };
+  const handleVideoPause = useCallback(() => {
+    setIsPlaying(false);
+  }, []);
 
-  const handleVideoEnded = () => {
+  const handleVideoEnded = useCallback(() => {
     setIsPlaying(false);
     setCurrentTime(0);
+  }, []);
 
-    if (activeVideo === videoRef.current) {
-      activeVideo = null;
-    }
-  };
-  const handleVideoToggle = async () => {
+  const handleLoadedMetadata = useCallback(() => {
     if (!videoRef.current) return;
+    setDuration(videoRef.current.duration);
+  }, []);
 
-    if (isPlaying) {
-      videoRef.current.pause();
-      setIsPlaying(false);
-    }
-    if (activeVideo === videoRef.current) {
-      activeVideo = null;
-      activeSetIsPlaying = null;
-    } else {
-      try {
-        if (activeVideo && activeVideo !== videoRef.current) {
-          activeVideo.pause();
-          activeSetIsPlaying(false);
-        }
+  const handleTimeUpdate = useCallback(() => {
+    if (!videoRef.current) return;
+    setCurrentTime(videoRef.current.currentTime);
+  }, []);
 
-        await videoRef.current.play();
+  const formatDuration = useCallback(
+    (time = duration) => {
+      if (!Number.isFinite(time)) return "0:00";
 
-        activeVideo = videoRef.current;
-        activeSetIsPlaying = setIsPlaying;
+      const minutes = Math.floor(time / 60);
+      const seconds = Math.floor(time % 60);
 
-        setIsPlaying(true);
-      } catch (error) {
-        console.error("Error playing video:", error);
-      }
-    }
-  };
-
-  const formatTime = (time) => {
-    const minutes = Math.floor(time / 60);
-    const seconds = Math.floor(time % 60);
-
-    return `${minutes}:${String(seconds).padStart(2, "0")}`;
-  };
-
-  const formatDuration = () => formatTime(duration);
+      return `${minutes}:${String(seconds).padStart(2, "0")}`;
+    },
+    [duration],
+  );
 
   return {
     videoRef,
@@ -77,12 +62,13 @@ const useVideoPlayer = () => {
     duration,
     currentTime,
     handleVideoToggle,
+    handleVideoPlay,
+    handleVideoPause,
     handleVideoEnded,
     handleLoadedMetadata,
     handleTimeUpdate,
-    formatTime,
     formatDuration,
   };
-};
+}
 
 export default useVideoPlayer;

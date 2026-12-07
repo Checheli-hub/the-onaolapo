@@ -5,6 +5,8 @@
 .hero-content {
   width: 100%;
   max-width: 36rem;
+  margin: 0 auto;
+  text-align: center;
 }
 
 .hero-content p:first-of-type {
@@ -13,27 +15,33 @@
   font-weight: 500;
   color: var(--color-green);
 }
+
 .hero-content h1 {
   font-size: 3.5rem;
   line-height: 1.2;
   max-width: 30rem;
-  margin-bottom: 2rem;
+  margin: 0 auto 2rem;
 }
+
 .hero-content p:last-of-type {
   font-size: 1.7rem;
   color: var(--color-green);
   line-height: 1.5;
   max-width: 30rem;
-  margin-bottom: 3rem;
+  margin: 0 auto 3rem;
 }
 
 .hero-buttons {
   display: flex;
   flex-direction: column;
+  align-items: center;
   gap: 1rem;
   cursor: pointer;
 }
+
 .hero-buttons .btn:first-of-type {
+  width: 100%;
+  max-width: 34rem;
   border-radius: 3.5rem;
   border: none;
   background-color: var(--color-green);
@@ -47,6 +55,11 @@
 }
 
 .hero-buttons .btn:last-of-type {
+  width: 100%;
+  max-width: 34rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   border-radius: 3.5rem;
   border: none;
   background-color: var(--color-secondary);
@@ -54,18 +67,20 @@
   padding: 1rem 2rem;
   font-size: 1.2rem;
   gap: 0.5rem;
+  text-align: center;
 }
 
 .conversation-link {
-  display: inline-flex;
+  display: flex;
   justify-content: center;
   align-items: center;
   gap: 0.5rem;
+  width: fit-content;
   font-size: 1.2rem;
   font-weight: 600;
   color: var(--color-green);
   text-decoration: none;
-  margin-top: 1rem;
+  margin: 1rem auto 0;
 }
 
 .hero-image {
@@ -144,20 +159,25 @@
   .hero-content {
     grid-area: content;
     max-width: 100%;
+    margin: 0;
+    text-align: left;
   }
 
   .hero-content h1 {
     font-size: 3.2rem;
     max-width: 42rem;
+    margin: 0 0 2rem;
   }
 
   .hero-content p:first-of-type {
     font-size: 1.2rem;
   }
+
   .hero-content p:last-of-type {
     font-size: 1.6rem;
     max-width: 38rem;
     line-height: 1.6;
+    margin: 0 0 3rem;
   }
 
   .hero-buttons {
@@ -168,6 +188,7 @@
   }
 
   .hero-buttons .btn {
+    width: auto;
     white-space: nowrap;
     font-size: 1.3rem;
     padding: 1.3rem 2rem;
@@ -177,7 +198,7 @@
     font-size: 1.2rem;
     grid-area: conversation;
     justify-self: start;
-    margin-top: 0.5rem;
+    margin: 0.5rem 0 0;
   }
 
   .hero-hosts {
@@ -205,6 +226,7 @@
     inset: 0;
     display: block;
   }
+
   .hero-image img:last-of-type {
     position: absolute;
     top: 3%;
@@ -215,6 +237,7 @@
     border-radius: 1.2rem;
     z-index: 1;
   }
+
   .hero-image img:first-of-type {
     position: absolute;
     left: 0;
@@ -225,6 +248,7 @@
     border-radius: 1.2rem;
     z-index: 2;
   }
+
   .hero-image-label {
     position: absolute;
     top: 4%;
@@ -240,6 +264,7 @@
     border-radius: 1rem;
     z-index: 3;
   }
+
   .hero-image-caption {
     position: absolute;
     bottom: 4%;
@@ -250,11 +275,13 @@
     border-radius: 1rem;
     z-index: 4;
   }
+
   .hero-image-caption h4 {
     color: var(--color-primary);
     font-size: 1.2rem;
     margin-bottom: 0.4rem;
   }
+
   .hero-image-caption p {
     color: var(--color-text-light);
     font-size: 1rem;
@@ -268,6 +295,7 @@
     padding: 4rem 5.5rem;
     min-height: 48rem;
   }
+
   .hero-content h1 {
     font-size: 3.6rem;
     line-height: 1.1;
@@ -286,6 +314,7 @@
   .hero-buttons {
     gap: 1.5rem;
   }
+
   .hero-buttons .btn {
     display: inline-flex;
     justify-content: center;
@@ -313,12 +342,15 @@
     font-size: 1.9rem;
     padding: 1.4rem;
   }
+
   .hero-image-caption {
     padding: 1.5rem 1.8rem;
   }
+
   .hero-image-caption h4 {
     font-size: 1.3rem;
   }
+
   .hero-image-caption p {
     font-size: 1.1rem;
   }
@@ -330,12 +362,15 @@
     padding-right: 7rem;
     column-gap: 5rem;
   }
+
   .hero-content h1 {
     font-size: 4.5rem;
   }
+
   .hero-content p:first-of-type {
     font-size: 1.5rem;
   }
+
   .hero-content p:last-of-type {
     font-size: 1.8rem;
     line-height: 1.7;
@@ -344,6 +379,7 @@
   .hero-image {
     height: 46rem;
   }
+
   .hero-buttons .btn {
     font-size: 1.7rem;
     padding: 1.7rem 3rem;

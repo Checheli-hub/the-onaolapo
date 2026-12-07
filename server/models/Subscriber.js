@@ -12,7 +12,6 @@ const subscriberSchema = new mongoose.Schema({
     type: Date,
     default: Date.now,
   },
-
   isSubscribed: {
     type: Boolean,
     default: true,
@@ -28,6 +27,11 @@ const subscriberSchema = new mongoose.Schema({
   consentDate: {
     type: Date,
     default: null,
+  },
+  unsubscribeToken: {
+    type: String,
+    unique: true,
+    sparse: true,
   },
 });
 

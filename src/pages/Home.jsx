@@ -8,11 +8,12 @@ import WhyPodcast from "../components/WhyPodcast";
 import MeetYourHost from "../components/MeetYourHost";
 import Campaign from "../components/Campaign";
 import EveryonesPlace from "../components/EveryonesPlace";
+
 function Home() {
   return (
     <div>
       <Hero />
-      <StorySection videoSrc={story} />
+      <StorySection />
       <Conversation videoSrc={story} />
       <Button
         className="view-episodes-btn"

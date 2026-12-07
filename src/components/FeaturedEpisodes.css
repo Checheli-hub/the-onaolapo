@@ -1,79 +1,188 @@
 .featured-episodes-section {
   background-color: #fbf9f2;
-  padding: 2rem;
+  padding: 3rem 2rem;
 }
 
 .video-text-wrapper {
+  width: 100%;
+  max-width: 130rem;
+  margin: 0 auto;
   background-color: #142e2a;
   border-radius: 2rem;
-  color: white;
+  color: #faf8f2;
   overflow: hidden;
 }
 
 .featured-episodes-video {
+  position: relative;
   width: 100%;
-}
-.featured-episodes-video video {
-  width: 100%;
-  display: block;
-  aspect-ratio: 16/9;
-  object-fit: cover;
-  border-radius: 1rem;
 }
 
-.featured-episodes-video {
+.featured-episodes-video .youtube-video-wrapper,
+.featured-episodes-video .youtube-video-container {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+}
+
+.featured-episodes-video .youtube-video-container {
   position: relative;
 }
 
-.episode-video-player {
+.featured-episodes-video .youtube-player,
+.featured-episodes-video .youtube-video-thumbnail {
+  position: absolute;
+  inset: 0;
   width: 100%;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
-  object-position: center 16%;
+  height: 100%;
 }
 
-.episode-video-duration {
-  position: absolute;
-  bottom: 1rem;
-  left: 1rem;
-  z-index: 2;
-  display: inline-flex;
+.featured-episodes-video .youtube-video-thumbnail {
+  object-fit: cover;
+  object-position: center;
+}
+
+.featured-video-unavailable {
+  aspect-ratio: 16 / 9;
+  display: flex;
   align-items: center;
   justify-content: center;
-  gap: 0.6rem;
-  width: fit-content;
-  padding: 0.8rem 1.4rem;
-  border-radius: 50px;
-  border: none;
-  background: var(--color-secondary);
-  color: var(--color-primary);
-  font-size: 1.2rem;
-  cursor: pointer;
-  margin-bottom: 0;
+  background: #000;
+  color: white;
+  padding: 2rem;
+  text-align: center;
 }
 
 .featured-episodes-texts {
   display: flex;
   flex-direction: column;
-  padding: 2rem;
+  padding: 2.8rem 2.5rem 3.5rem;
 }
 
 .featured-conversation {
-  color: var(--color-secondary);
-  font-size: 1.2rem;
-  margin: 1rem 0 2rem 0;
+  width: fit-content;
+  color: #e9b44c;
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.2rem;
+  margin: 0 0 1.8rem;
 }
 
 .featured-heading {
-  font-size: 3rem;
+  max-width: 65rem;
+  color: #faf8f2;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2.8rem, 5vw, 4.2rem);
+  font-weight: 700;
   line-height: 1.2;
-  margin-bottom: 2rem;
+  margin: 0 0 1.8rem;
   white-space: pre-line;
 }
 
 .featured-paragraphs {
-  margin-bottom: 2rem;
+  max-width: 65rem;
+  color: rgba(250, 248, 242, 0.82);
+  font-size: 1.5rem;
+  line-height: 1.8;
+  margin: 0 0 2.5rem;
 }
-.featured-duration {
-  margin-bottom: 2rem;
+
+.featured-presenter {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  margin-top: 0.5rem;
+}
+
+.featured-presenter-line {
+  display: block;
+  width: 3.5rem;
+  height: 2px;
+  background-color: #e9b44c;
+  flex-shrink: 0;
+}
+
+.featured-presenter p {
+  color: rgba(250, 248, 242, 0.75);
+  font-size: 1.3rem;
+  margin: 0;
+}
+
+.featured-presenter strong {
+  color: #e9b44c;
+  font-weight: 600;
+}
+
+@media (min-width: 768px) {
+  .featured-episodes-section {
+    padding: 5rem 4rem;
+  }
+
+  .featured-episodes-texts {
+    padding: 2.8rem 5rem 4rem;
+  }
+
+  .featured-paragraphs {
+    font-size: 1.6rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .featured-episodes-section {
+    padding: 6rem 5%;
+  }
+
+  .featured-episodes-texts {
+    padding: 3rem 5rem 4rem;
+  }
+}
+
+@media (min-width: 1440px) {
+  .featured-episodes-texts {
+    padding: 3.5rem 6rem 4.5rem;
+  }
+
+  .featured-heading {
+    font-size: 4.5rem;
+  }
+
+  .featured-paragraphs {
+    font-size: 1.7rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .featured-episodes-section {
+    padding: 1.5rem;
+  }
+
+  .video-text-wrapper {
+    border-radius: 1.6rem;
+  }
+
+  .featured-episodes-texts {
+    padding: 2.5rem 1.8rem 2.8rem;
+  }
+
+  .featured-conversation {
+    font-size: 1rem;
+    letter-spacing: 0.16rem;
+    margin-bottom: 1.4rem;
+  }
+
+  .featured-heading {
+    font-size: 2.6rem;
+    line-height: 1.25;
+    margin-bottom: 1.4rem;
+  }
+
+  .featured-paragraphs {
+    font-size: 1.35rem;
+    line-height: 1.75;
+    margin-bottom: 2rem;
+  }
+
+  .featured-presenter p {
+    font-size: 1.2rem;
+  }
 }

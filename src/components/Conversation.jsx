@@ -1,22 +1,46 @@
-import React from "react";
-import noah from "../assets/images/noah.png";
-import VideoPlayButton from "../reusable/VideoPlayButton";
-import useVideoPlayer from "../hooks/useVideoPlayer";
-import HerVoice from "./HerVoice";
-import Parenting from "./Parenting";
+import React, { useEffect, useState } from "react";
+import api from "../api/axios";
+import YouTubeVideoPlayer from "../reusable/YoutubeVideoPlayer";
 import "./Conversation.css";
 
-function Conversation({ videoSrc }) {
-  const {
-    isPlaying,
-    handleVideoToggle,
-    videoRef,
-    handleVideoEnded,
-    handleLoadedMetadata,
-    duration,
-    currentTime,
-    handleTimeUpdate,
-  } = useVideoPlayer();
+function Conversation() {
+  const [homeVideos, setHomeVideos] = useState([]);
+  const [activeVideoId, setActiveVideoId] = useState(null);
+
+  useEffect(() => {
+    const fetchHomeVideos = async () => {
+      try {
+        const response = await api.get("/home-videos");
+        setHomeVideos(response.data.homeVideos);
+      } catch (error) {
+        console.error("Failed to fetch Home videos:", error);
+      }
+    };
+    const interval = setInterval(fetchHomeVideos, 5000);
+
+    fetchHomeVideos();
+
+    window.addEventListener("homeVideosUpdated", fetchHomeVideos);
+
+    return () => {
+      window.removeEventListener("homeVideosUpdated", fetchHomeVideos);
+      clearInterval(interval);
+    };
+  }, []);
+  const cardClasses = [
+    {
+      wrapper: "conversation-wrapper",
+      bottom: "conversation-bottom",
+    },
+    {
+      wrapper: "hervoice-section",
+      bottom: "hervoice-bottom",
+    },
+    {
+      wrapper: "parenting-section",
+      bottom: "parenting-bottom",
+    },
+  ];
 
   return (
     <section className="conversation-section">
@@ -35,37 +59,24 @@ function Conversation({ videoSrc }) {
       </div>
 
       <div className="conversation-cards">
-        <div className="conversation-wrapper">
-          <div className="video-wrapper">
-            <video
-              ref={videoRef}
-              poster={noah}
-              className="video-player"
-              playsInline
-              onEnded={handleVideoEnded}
-              onLoadedMetadata={handleLoadedMetadata}
-              onTimeUpdate={handleTimeUpdate}
-            >
-              <source src={videoSrc} type="video/mp4" />
-            </video>
+        {homeVideos.map((video, index) => {
+          const classes = cardClasses[index] || cardClasses[0];
 
-            <VideoPlayButton
-              className="video-play-btn"
-              isPlaying={isPlaying}
-              onToggle={handleVideoToggle}
-              duration={duration}
-              currentTime={currentTime}
-            />
-          </div>
+          return (
+            <div className={classes.wrapper} key={video._id}>
+              <YouTubeVideoPlayer
+                video={video}
+                activeVideoId={activeVideoId}
+                setActiveVideoId={setActiveVideoId}
+              />
 
-          <div className="conversation-bottom">
-            <p>Child Protection</p>
-            <h3>Every child deserves to feel safe</h3>
-          </div>
-        </div>
-
-        <HerVoice videoSrc={videoSrc} />
-        <Parenting videoSrc={videoSrc} />
+              <div className={classes.bottom}>
+                <p>{video.category}</p>
+                <h3>{video.title}</h3>
+              </div>
+            </div>
+          );
+        })}
       </div>
     </section>
   );

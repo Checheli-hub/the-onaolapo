@@ -12,7 +12,7 @@ import "./Contact.css";
 
 function Contact() {
   const whatsappNumber = "2348039387891";
-  const email = "noahjmh@yahoo.com";
+  const email = "theonaolaposhow@gmail.com";
   const phone = "+234 803 938 7891";
 
   const whatsappMessage = encodeURIComponent(

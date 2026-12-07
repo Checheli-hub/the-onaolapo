@@ -1,0 +1,164 @@
+.admin-dashboard {
+  display: flex;
+  min-height: 100vh;
+  background: #faf8f2;
+  color: #24323d;
+}
+
+.admin-sidebar {
+  width: 250px;
+  min-height: 100vh;
+  padding: 3rem 2rem;
+  background: #102f29;
+  color: #fff;
+}
+
+.admin-sidebar h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.admin-sidebar p {
+  color: #d9a441;
+  margin-bottom: 4rem;
+}
+
+.admin-sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.admin-sidebar nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.5rem;
+  padding: 1rem;
+  border-radius: 0.6rem;
+  transition: background 0.3s ease;
+}
+
+.admin-sidebar nav a:hover,
+.admin-sidebar nav a.active {
+  background: #1b3a4b;
+  color: #d9a441;
+}
+.admin-main {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 3rem;
+}
+
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #ddd;
+}
+
+.admin-header p {
+  color: #00794f;
+  font-size: 1.4rem;
+}
+
+.admin-header h1 {
+  font-size: 2.8rem;
+  margin-top: 0.5rem;
+}
+
+.admin-content {
+  margin-top: 3rem;
+  padding: 3rem;
+  background: #fff;
+  border-radius: 1rem;
+}
+
+.admin-content h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.admin-content p {
+  font-size: 1.5rem;
+  line-height: 1.6;
+}
+
+.admin-logout {
+  width: 100%;
+  margin-top: 4rem;
+  padding: 1.2rem;
+  border: 1px solid #d9a441;
+  border-radius: 0.6rem;
+  background: transparent;
+  color: #fff;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.admin-logout:hover {
+  background: #d9a441;
+  color: #102f29;
+}
+
+@media (max-width: 768px) {
+  .admin-dashboard {
+    flex-direction: column;
+  }
+
+  .admin-sidebar {
+    width: 100%;
+    min-height: auto;
+    padding: 2rem;
+  }
+
+  .admin-sidebar p {
+    margin-bottom: 2rem;
+  }
+
+  .admin-sidebar nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+  }
+
+  .admin-sidebar nav a {
+    font-size: 1.3rem;
+    padding: 0.8rem;
+  }
+
+  .admin-logout {
+    width: auto;
+    margin-top: 2rem;
+    padding: 1rem 2rem;
+  }
+
+  .admin-main {
+    padding: 2rem;
+  }
+
+  .admin-header h1 {
+    font-size: 2.2rem;
+  }
+
+  .admin-content {
+    padding: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .admin-sidebar nav {
+    flex-direction: column;
+  }
+
+  .admin-sidebar nav a {
+    width: 100%;
+  }
+
+  .admin-main {
+    padding: 1.5rem;
+  }
+}

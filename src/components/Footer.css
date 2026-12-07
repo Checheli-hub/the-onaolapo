@@ -104,13 +104,13 @@
   color: #c4d0ca;
   margin-top: 1.5rem;
 }
-
 .footer-credit a {
   color: var(--color-accent);
   font-weight: 700;
   text-decoration: none;
   border-bottom: 1px solid var(--color-accent);
   transition: color 0.3s ease;
+  margin-left: 0.4rem;
 }
 
 .footer-credit a:hover {

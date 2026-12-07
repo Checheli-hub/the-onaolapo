@@ -38,28 +38,22 @@ function YouthProgrammes() {
 
     try {
       const response = await fetch(
-        "https://formsubmit.co/ajax/abdulkudusyusuf79@gmail.com",
+        "http://localhost:5000/api/youth-programmes",
         {
           method: "POST",
           headers: {
             "Content-Type": "application/json",
             Accept: "application/json",
           },
-          body: JSON.stringify({
-            ...formData,
-            _subject: "New Youth Programme Enquiry - The Onaolapo",
-            _template: "table",
-            _replyto: formData.email,
-          }),
+          body: JSON.stringify(formData),
         },
       );
 
       const result = await response.json();
 
-      if (!response.ok || String(result.success) !== "true") {
+      if (!response.ok) {
         throw new Error(
-          result.message ||
-            "Your application could not be sent. Please try again.",
+          result.message || "Your enquiry could not be sent. Please try again.",
         );
       }
 

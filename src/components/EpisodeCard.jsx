@@ -1,50 +1,22 @@
 import React from "react";
-import useVideoPlayer from "../hooks/useVideoPlayer";
-import VideoPlayButton from "../reusable/VideoPlayButton";
+import { Link } from "react-router-dom";
+import YouTubeVideoPlayer from "../reusable/YoutubeVideoPlayer";
 import "./EpisodeCard.css";
 
-import { Link } from "react-router-dom";
-
-function EpisodeCard({ episode }) {
-  const {
-    isPlaying,
-    handleVideoToggle,
-    videoRef,
-    handleVideoEnded,
-    handleLoadedMetadata,
-    duration,
-    currentTime,
-    handleTimeUpdate,
-  } = useVideoPlayer();
-
+function EpisodeCard({ episode, activeVideoId, setActiveVideoId }) {
   return (
     <section className="episode-card">
-      <div className="episode-card-image">
-        <video
-          ref={videoRef}
-          className="episode-video-player"
-          poster={episode.thumbnail}
-          playsInline
-          preload="none"
-          onEnded={handleVideoEnded}
-          onLoadedMetadata={handleLoadedMetadata}
-          onTimeUpdate={handleTimeUpdate}
-        >
-          <source src={episode.videoUrl} type="video/mp4" />
-        </video>
-        <VideoPlayButton
-          isPlaying={isPlaying}
-          onToggle={handleVideoToggle}
-          duration={duration}
-          currentTime={currentTime}
-          className="episode-video-duration"
-        />
-      </div>
+      <YouTubeVideoPlayer
+        video={episode}
+        activeVideoId={activeVideoId}
+        setActiveVideoId={setActiveVideoId}
+      />
+
       <div className="episode-card-content">
         <p className="episode-card-category">{episode.category}</p>
         <p className="episode-card-title">{episode.title}</p>
         <p className="episode-card-description">{episode.shortDescription}</p>
-        <Link className="episode-card-link" to={`/episodes/${episode.id}`}>
+        <Link className="episode-card-link" to={`/episodes/${episode._id}`}>
           View episode details
         </Link>
       </div>
