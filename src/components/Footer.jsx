@@ -27,8 +27,8 @@ function Footer() {
           <div className="footer-column">
             <h3>Take action</h3>
             <Link to="/getInvolved/fundraising">Donates</Link>
-            <Link to="/getInvolved">Volunteer</Link>
-            <Link to="/getInvolved">Partner with us</Link>
+            <Link to="/getInvolved/volunteer">Volunteer</Link>
+            <Link to="/getInvolved/partnership">Partner with us</Link>
           </div>
         </div>
 
